@@ -1,0 +1,8 @@
+{
+  "name": "Collision, Conservation of Momentum & Safe Travel Studio",
+  "description": "Interactive physics simulation studio for elastic & inelastic collisions, conservation of linear momentum, ballistic recoil, variable-mass trolleys, and crash-test impulse safety.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
